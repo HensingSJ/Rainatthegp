@@ -581,16 +581,22 @@
     "FP3": {
       "start": "2026-11-28T14:30:00Z",
       "end": "2026-11-28T15:30:00Z",
-      "forecast": null,
-      "forecastAt": null,
-      "outcome": null,
+      "forecast": 0,
+      "forecastAt": "2026-11-28T18:50:59Z",
+      "outcome": {
+        "wet": false,
+        "source": "metar",
+        "station": "OTHH",
+        "reports": 1,
+        "checkedAt": "2026-11-28T18:50:59Z"
+      },
       "final": false
     },
     "Q": {
       "start": "2026-11-28T18:00:00Z",
       "end": "2026-11-28T19:00:00Z",
-      "forecast": null,
-      "forecastAt": null,
+      "forecast": 0,
+      "forecastAt": "2026-11-28T18:50:59Z",
       "outcome": null,
       "final": false
     },
